@@ -55,7 +55,7 @@ git clone https://github.com/YOUR_USERNAME/micro-torch.git
 Navigate into the project:
 
 ```bash
-cd micro-torch
+cd microtorch
 ```
 
 Install Jupyter Notebook if needed:
